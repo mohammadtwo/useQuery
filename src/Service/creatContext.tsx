@@ -7,8 +7,8 @@ export type User = {
 };
 
 type UserContextType = {
-  user: User[] | null;
-} | null;
+  user: User[]
+} |null
 
 export const UserContext = createContext<UserContextType>(null);
 

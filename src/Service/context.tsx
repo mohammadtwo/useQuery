@@ -1,12 +1,11 @@
+import { useChekType } from "../hooks/useChekType";
 import { UserContext} from "./creatContext";
-import { useUsers } from "../hooks/useUsers";
 export function Context({ children }: { children: React.ReactNode }) {
-  const { data } = useUsers();
-  let user =null
-    if(data!==undefined)
-        user=data
+  const  {user}  = useChekType()
+
+   
   return (
-    <UserContext.Provider value={{ user }}>{children}</UserContext.Provider>
+    <UserContext.Provider value={{user }}>{children}</UserContext.Provider>
   );
 }
 
